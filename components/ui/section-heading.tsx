@@ -13,23 +13,24 @@ export function SectionHeading({
   align = "center",
   light = false,
 }: SectionHeadingProps) {
-  const alignClass = align === "center" ? "text-center items-center" : "text-left items-start";
+  const alignClass =
+    align === "center" ? "text-center items-center" : "text-left items-start";
 
   return (
-    <div className={`flex flex-col gap-3 ${alignClass}`}>
+    <div className={`flex flex-col gap-4 ${alignClass}`}>
       {label && (
         <span
-          className={`inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full border ${
+          className={`inline-flex items-center text-[11px] font-semibold uppercase tracking-[0.08em] px-3 py-1.5 rounded-full border ${
             light
-              ? "text-[#0EA5A4] border-[#0EA5A4]/30 bg-[#0EA5A4]/10"
-              : "text-[#2563EB] border-[#2563EB]/20 bg-[#EFF6FF]"
+              ? "text-[#0EA5A4] border-[#0EA5A4]/25 bg-[#0EA5A4]/10"
+              : "text-[#2563EB] border-[#2563EB]/18 bg-[#EFF6FF]"
           }`}
         >
           {label}
         </span>
       )}
       <h2
-        className={`text-3xl sm:text-4xl font-bold tracking-tight leading-tight ${
+        className={`text-[1.75rem] sm:text-[2.25rem] font-extrabold tracking-[-0.025em] leading-[1.15] ${
           light ? "text-white" : "text-[#0F172A]"
         }`}
       >
@@ -37,7 +38,7 @@ export function SectionHeading({
       </h2>
       {subtitle && (
         <p
-          className={`text-base sm:text-lg max-w-2xl leading-relaxed ${
+          className={`text-base sm:text-[1.0625rem] max-w-xl leading-[1.7] ${
             light ? "text-slate-300" : "text-[#475569]"
           }`}
         >
